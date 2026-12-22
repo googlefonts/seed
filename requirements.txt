@@ -102,7 +102,7 @@ rstr==3.2.2
 ruamel.yaml==0.18.15
 ruamel.yaml.clib==0.2.12
 selenium==4.35.0
-sh==2.2.2
+sh==2.2.4
 shaperglot==1.1.0
 six==1.17.0
 skia-pathops==0.8.0.post2
