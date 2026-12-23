@@ -95,7 +95,7 @@ python-bidi==0.4.2
 python-dateutil==2.9.0.post0
 PyYAML==6.0.2
 regex==2025.7.34
-requests==2.32.5
+requests==2.33.0
 resvg-cli==0.44.0
 rich==14.1.0
 rstr==3.2.2
